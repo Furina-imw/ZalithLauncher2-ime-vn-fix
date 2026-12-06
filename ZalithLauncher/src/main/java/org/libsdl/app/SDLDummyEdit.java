@@ -19,7 +19,7 @@ import android.view.inputmethod.InputConnection;
 public class SDLDummyEdit extends View implements View.OnKeyListener
 {
     /** true：去掉 NO_SUGGESTIONS 等标志，让输入法使用标准的合成文本模式 */
-    private static final boolean FORCE_STANDARD_TEXT_MODE = true;
+    private static final boolean FORCE_STANDARD_TEXT_MODE = false;
 
     InputConnection ic;
     int input_type;
