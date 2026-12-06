@@ -39,7 +39,7 @@ class SDLInputConnection extends BaseInputConnection
         mEditText = new EditText(SDL.getContext());
         // 统一入口：Editable 是唯一的事实来源。无论输入法通过哪条路径（含未被 override 的）改动文本，
         // 都在这里触发与游戏的差量同步；批处理期间 updateText 会自行延后。
-        mEditText.getEditableText().addTextChangedListener(new TextWatcher() {
+        mEditText.addTextChangedListener(new TextWatcher() {
             @Override public void beforeTextChanged(CharSequence s, int st, int c, int a) {}
             @Override public void onTextChanged(CharSequence s, int st, int b, int c) {}
             @Override public void afterTextChanged(Editable e) { updateText(); }
