@@ -1,0 +1,133 @@
+name: Auto Release (IME patch)
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Upstream tag to build (empty = latest release)"
+        required: false
+        default: ""
+      force:
+        description: "Rebuild even if this tag was already released"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+env:
+  UPSTREAM: ZalithLauncher/zalithlauncher2
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve upstream tag
+        id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${{ github.event.inputs.tag }}"
+          if [ -z "$tag" ]; then
+            tag=$(gh api repos/$UPSTREAM/releases/latest --jq .tag_name)
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "mytag=${tag}-vi" >> "$GITHUB_OUTPUT"
+          if gh release view "${tag}-vi" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
+             && [ "${{ github.event.inputs.force }}" != "true" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Already released: ${tag}-vi"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout patch
+        if: steps.v.outputs.skip != 'true'
+        uses: actions/checkout@v6
+        with:
+          path: fix
+
+      - name: Checkout upstream
+        if: steps.v.outputs.skip != 'true'
+        uses: actions/checkout@v6
+        with:
+          repository: ${{ env.UPSTREAM }}
+          ref: ${{ steps.v.outputs.tag }}
+          submodules: recursive
+          path: src
+
+      - name: Apply IME patch
+        if: steps.v.outputs.skip != 'true'
+        working-directory: src
+        run: |
+          set -e
+          git apply --check ../fix/patches/ime-vn.patch
+          git apply ../fix/patches/ime-vn.patch
+          grep -q "mEditText.addTextChangedListener" ZalithLauncher/src/main/java/org/libsdl/app/SDLInputConnection.java
+          echo "Patch applied OK"
+
+      - name: Restore signing key
+        if: steps.v.outputs.skip != 'true'
+        working-directory: src
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: |
+          test -n "$KEYSTORE_B64" || { echo "::error::Missing secret KEYSTORE_B64"; exit 1; }
+          echo "$KEYSTORE_B64" | base64 -d > ZalithLauncher/zalith_launcher.jks
+
+      - uses: actions/setup-java@v5
+        if: steps.v.outputs.skip != 'true'
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v5
+        if: steps.v.outputs.skip != 'true'
+        with:
+          add-job-summary: "on-failure"
+
+      - uses: dtolnay/rust-toolchain@stable
+        if: steps.v.outputs.skip != 'true'
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,i686-linux-android,x86_64-linux-android
+
+      - name: Install cargo-ndk
+        if: steps.v.outputs.skip != 'true'
+        run: |
+          version="4.1.2"
+          curl -sL "https://github.com/bbqsrc/cargo-ndk/releases/download/v${version}/cargo-ndk-x86_64-unknown-linux-gnu-v${version}.tgz" |
+            tar xz -C "$HOME/.cargo/bin" --strip-components=1
+          chmod +x "$HOME/.cargo/bin"/cargo-ndk*
+
+      - name: Setup Android NDK
+        if: steps.v.outputs.skip != 'true'
+        run: |
+          ndk=$(ls -d "$ANDROID_HOME"/ndk/* 2>/dev/null | sort -V | tail -1)
+          if [ -z "$ndk" ] || [ ! -f "$ndk/source.properties" ]; then
+            sdkmanager --install "ndk;27.0.12077973"
+            ndk=$(ls -d "$ANDROID_HOME"/ndk/* | sort -V | tail -1)
+          fi
+          echo "ANDROID_NDK_HOME=$ndk" >> "$GITHUB_ENV"
+
+      - name: Build release APK (arm64)
+        if: steps.v.outputs.skip != 'true'
+        working-directory: src
+        env:
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew ZalithLauncher:assembleRelease -Darch=arm64
+          ls -la ZalithLauncher/build/outputs/apk/release/
+
+      - name: Publish release
+        if: steps.v.outputs.skip != 'true'
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ steps.v.outputs.mytag }}
+          name: "${{ steps.v.outputs.tag }} + Vietnamese IME fix"
+          body: "Upstream ${{ steps.v.outputs.tag }} with the SDL3 Vietnamese IME patch applied automatically."
+          files: src/ZalithLauncher/build/outputs/apk/release/*.apk
+          fail_on_unmatched_files: true
