@@ -1,0 +1,355 @@
+--------- beginning of main
+12-06 20:05:14.651 28294 28378 I SDLImeController: IME: show requested by GAME
+12-06 20:05:14.713 28294 28294 I SDLImeController: IME: shown by GAME
+12-06 20:05:14.790 28294 28294 W SDLInputConn: finishComposingText() [text="" sel=0,0 comp=-1,-1]
+12-06 20:05:14.793 28294 28294 W SDLInputConn: updateText sent="" -> now=""
+12-06 20:05:14.793 28294 28294 W SDLInputConn: diff: keep=0 backspaces=0 commit=""
+12-06 20:05:16.984 28294 28294 W SDLInputConn: commitText("m", 1) [text="" sel=0,0 comp=-1,-1]
+12-06 20:05:16.989 28294 28294 W SDLInputConn: updateText sent="" -> now="m"
+12-06 20:05:16.989 28294 28294 W SDLInputConn: diff: keep=0 backspaces=0 commit="m"
+12-06 20:05:17.183 28294 28294 W SDLInputConn: commitText("a", 1) [text="m" sel=1,1 comp=-1,-1]
+12-06 20:05:17.185 28294 28294 W SDLInputConn: updateText sent="m" -> now="ma"
+12-06 20:05:17.185 28294 28294 W SDLInputConn: diff: keep=1 backspaces=0 commit="a"
+12-06 20:05:17.341 28294 28294 W SDLInputConn: commitText("y", 1) [text="ma" sel=2,2 comp=-1,-1]
+12-06 20:05:17.342 28294 28294 W SDLInputConn: updateText sent="ma" -> now="may"
+12-06 20:05:17.342 28294 28294 W SDLInputConn: diff: keep=2 backspaces=0 commit="y"
+12-06 20:05:17.432 28294 28294 W SDLInputConn: replaceText(1, 3, "áy", 1) [text="may" sel=3,3 comp=-1,-1]
+12-06 20:05:17.433 28294 28294 W SDLInputConn: updateText sent="may" -> now="máy"
+12-06 20:05:17.434 28294 28294 W SDLInputConn: diff: keep=1 backspaces=2 commit="áy"
+12-06 20:05:17.837 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy" sel=3,3 comp=-1,-1]
+12-06 20:05:17.838 28294 28294 W SDLInputConn: updateText sent="máy" -> now="máy "
+12-06 20:05:17.838 28294 28294 W SDLInputConn: diff: keep=3 backspaces=0 commit=" "
+12-06 20:05:17.986 28294 28294 W SDLInputConn: commitText("c", 1) [text="máy " sel=4,4 comp=-1,-1]
+12-06 20:05:17.988 28294 28294 W SDLInputConn: updateText sent="máy " -> now="máy c"
+12-06 20:05:17.988 28294 28294 W SDLInputConn: diff: keep=4 backspaces=0 commit="c"
+12-06 20:05:18.071 28294 28294 W SDLInputConn: commitText("h", 1) [text="máy c" sel=5,5 comp=-1,-1]
+12-06 20:05:18.072 28294 28294 W SDLInputConn: updateText sent="máy c" -> now="máy ch"
+12-06 20:05:18.072 28294 28294 W SDLInputConn: diff: keep=5 backspaces=0 commit="h"
+12-06 20:05:18.209 28294 28294 W SDLInputConn: commitText("u", 1) [text="máy ch" sel=6,6 comp=-1,-1]
+12-06 20:05:18.211 28294 28294 W SDLInputConn: updateText sent="máy ch" -> now="máy chu"
+12-06 20:05:18.211 28294 28294 W SDLInputConn: diff: keep=6 backspaces=0 commit="u"
+12-06 20:05:18.293 28294 28294 W SDLInputConn: replaceText(6, 7, "ủ", 1) [text="máy chu" sel=7,7 comp=-1,-1]
+12-06 20:05:18.293 28294 28294 W SDLInputConn: updateText sent="máy chu" -> now="máy chủ"
+12-06 20:05:18.293 28294 28294 W SDLInputConn: diff: keep=6 backspaces=1 commit="ủ"
+12-06 20:05:18.609 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ" sel=7,7 comp=-1,-1]
+12-06 20:05:18.611 28294 28294 W SDLInputConn: updateText sent="máy chủ" -> now="máy chủ "
+12-06 20:05:18.611 28294 28294 W SDLInputConn: diff: keep=7 backspaces=0 commit=" "
+12-06 20:05:19.026 28294 28294 W SDLInputConn: commitText("t", 1) [text="máy chủ " sel=8,8 comp=-1,-1]
+12-06 20:05:19.027 28294 28294 W SDLInputConn: updateText sent="máy chủ " -> now="máy chủ t"
+12-06 20:05:19.027 28294 28294 W SDLInputConn: diff: keep=8 backspaces=0 commit="t"
+12-06 20:05:19.659 28294 28294 W SDLInputConn: commitText("c", 1) [text="máy chủ t" sel=9,9 comp=-1,-1]
+12-06 20:05:19.660 28294 28294 W SDLInputConn: updateText sent="máy chủ t" -> now="máy chủ tc"
+12-06 20:05:19.660 28294 28294 W SDLInputConn: diff: keep=9 backspaces=0 commit="c"
+12-06 20:05:19.783 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tc" sel=10,10 comp=-1,-1]
+12-06 20:05:19.784 28294 28294 W SDLInputConn: updateText sent="máy chủ tc" -> now="máy chủ tc"
+12-06 20:05:19.784 28294 28294 W SDLInputConn: diff: keep=10 backspaces=0 commit=""
+12-06 20:05:19.784 28294 28294 W SDLInputConn: commitText("u", 1) [text="máy chủ tc" sel=10,10 comp=-1,-1]
+12-06 20:05:19.785 28294 28294 W SDLInputConn: updateText sent="máy chủ tc" -> now="máy chủ tcu"
+12-06 20:05:19.785 28294 28294 W SDLInputConn: diff: keep=10 backspaces=0 commit="u"
+12-06 20:05:19.914 28294 28294 W SDLInputConn: commitText("a", 1) [text="máy chủ tcu" sel=11,11 comp=-1,-1]
+12-06 20:05:19.915 28294 28294 W SDLInputConn: updateText sent="máy chủ tcu" -> now="máy chủ tcua"
+12-06 20:05:19.915 28294 28294 W SDLInputConn: diff: keep=11 backspaces=0 commit="a"
+12-06 20:05:20.118 28294 28294 W SDLInputConn: commitText("r", 1) [text="máy chủ tcua" sel=12,12 comp=-1,-1]
+12-06 20:05:20.119 28294 28294 W SDLInputConn: updateText sent="máy chủ tcua" -> now="máy chủ tcuar"
+12-06 20:05:20.119 28294 28294 W SDLInputConn: diff: keep=12 backspaces=0 commit="r"
+12-06 20:05:20.319 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar" sel=13,13 comp=-1,-1]
+12-06 20:05:20.320 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar" -> now="máy chủ tcuar "
+12-06 20:05:20.320 28294 28294 W SDLInputConn: diff: keep=13 backspaces=0 commit=" "
+12-06 20:05:20.976 28294 28294 W SDLInputConn: commitText("r", 1) [text="máy chủ tcuar " sel=14,14 comp=-1,-1]
+12-06 20:05:20.977 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar " -> now="máy chủ tcuar r"
+12-06 20:05:20.977 28294 28294 W SDLInputConn: diff: keep=14 backspaces=0 commit="r"
+12-06 20:05:21.184 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tcuar r" sel=15,15 comp=-1,-1]
+12-06 20:05:21.186 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r" -> now="máy chủ tcuar r"
+12-06 20:05:21.186 28294 28294 W SDLInputConn: diff: keep=15 backspaces=0 commit=""
+12-06 20:05:21.323 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r" sel=15,15 comp=-1,-1]
+12-06 20:05:21.325 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r" -> now="máy chủ tcuar r "
+12-06 20:05:21.325 28294 28294 W SDLInputConn: diff: keep=15 backspaces=0 commit=" "
+12-06 20:05:23.243 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r " sel=16,16 comp=-1,-1]
+12-06 20:05:23.247 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r " -> now="máy chủ tcuar r  "
+12-06 20:05:23.247 28294 28294 W SDLInputConn: diff: keep=16 backspaces=0 commit=" "
+12-06 20:05:23.383 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tcuar r  " sel=17,17 comp=-1,-1]
+12-06 20:05:23.384 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  " -> now="máy chủ tcuar r  "
+12-06 20:05:23.384 28294 28294 W SDLInputConn: diff: keep=17 backspaces=0 commit=""
+12-06 20:05:23.395 28294 28294 W SDLInputConn: commitText("c", 1) [text="máy chủ tcuar r  " sel=17,17 comp=-1,-1]
+12-06 20:05:23.396 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  " -> now="máy chủ tcuar r  c"
+12-06 20:05:23.396 28294 28294 W SDLInputConn: diff: keep=17 backspaces=0 commit="c"
+12-06 20:05:23.573 28294 28294 W SDLInputConn: commitText("u", 1) [text="máy chủ tcuar r  c" sel=18,18 comp=-1,-1]
+12-06 20:05:23.574 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  c" -> now="máy chủ tcuar r  cu"
+12-06 20:05:23.574 28294 28294 W SDLInputConn: diff: keep=18 backspaces=0 commit="u"
+12-06 20:05:23.678 28294 28294 W SDLInputConn: commitText("a", 1) [text="máy chủ tcuar r  cu" sel=19,19 comp=-1,-1]
+12-06 20:05:23.679 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  cu" -> now="máy chủ tcuar r  cua"
+12-06 20:05:23.679 28294 28294 W SDLInputConn: diff: keep=19 backspaces=0 commit="a"
+12-06 20:05:23.891 28294 28294 W SDLInputConn: replaceText(18, 20, "ủa", 1) [text="máy chủ tcuar r  cua" sel=20,20 comp=-1,-1]
+12-06 20:05:23.892 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  cua" -> now="máy chủ tcuar r  của"
+12-06 20:05:23.892 28294 28294 W SDLInputConn: diff: keep=18 backspaces=2 commit="ủa"
+12-06 20:05:24.094 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của" sel=20,20 comp=-1,-1]
+12-06 20:05:24.095 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của" -> now="máy chủ tcuar r  của "
+12-06 20:05:24.095 28294 28294 W SDLInputConn: diff: keep=20 backspaces=0 commit=" "
+12-06 20:05:24.262 28294 28294 W SDLInputConn: commitText("t", 1) [text="máy chủ tcuar r  của " sel=21,21 comp=-1,-1]
+12-06 20:05:24.263 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của " -> now="máy chủ tcuar r  của t"
+12-06 20:05:24.263 28294 28294 W SDLInputConn: diff: keep=21 backspaces=0 commit="t"
+12-06 20:05:24.417 28294 28294 W SDLInputConn: commitText("o", 1) [text="máy chủ tcuar r  của t" sel=22,22 comp=-1,-1]
+12-06 20:05:24.418 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của t" -> now="máy chủ tcuar r  của to"
+12-06 20:05:24.419 28294 28294 W SDLInputConn: diff: keep=22 backspaces=0 commit="o"
+12-06 20:05:24.559 28294 28294 W SDLInputConn: replaceText(22, 23, "ô", 1) [text="máy chủ tcuar r  của to" sel=23,23 comp=-1,-1]
+12-06 20:05:24.560 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của to" -> now="máy chủ tcuar r  của tô"
+12-06 20:05:24.560 28294 28294 W SDLInputConn: diff: keep=22 backspaces=1 commit="ô"
+12-06 20:05:24.718 28294 28294 W SDLInputConn: commitText("i", 1) [text="máy chủ tcuar r  của tô" sel=23,23 comp=-1,-1]
+12-06 20:05:24.719 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tô" -> now="máy chủ tcuar r  của tôi"
+12-06 20:05:24.719 28294 28294 W SDLInputConn: diff: keep=23 backspaces=0 commit="i"
+12-06 20:05:27.100 28294 28294 W SDLInputConn: commitText("c", 1) [text="máy chủ tcuar r  của tôi" sel=24,24 comp=-1,-1]
+12-06 20:05:27.102 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tôi" -> now="máy chủ tcuar r  của tôic"
+12-06 20:05:27.102 28294 28294 W SDLInputConn: diff: keep=24 backspaces=0 commit="c"
+12-06 20:05:27.201 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tcuar r  của tôic" sel=25,25 comp=-1,-1]
+12-06 20:05:27.203 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tôic" -> now="máy chủ tcuar r  của tôic"
+12-06 20:05:27.203 28294 28294 W SDLInputConn: diff: keep=25 backspaces=0 commit=""
+12-06 20:05:27.204 28294 28294 W SDLInputConn: replaceText(22, 25, "ooico", 1) [text="máy chủ tcuar r  của tôic" sel=25,25 comp=-1,-1]
+12-06 20:05:27.205 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tôic" -> now="máy chủ tcuar r  của tooico"
+12-06 20:05:27.205 28294 28294 W SDLInputConn: diff: keep=22 backspaces=3 commit="ooico"
+12-06 20:05:27.390 28294 28294 W SDLInputConn: commitText("j", 1) [text="máy chủ tcuar r  của tooico" sel=27,27 comp=-1,-1]
+12-06 20:05:27.393 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooico" -> now="máy chủ tcuar r  của tooicoj"
+12-06 20:05:27.393 28294 28294 W SDLInputConn: diff: keep=27 backspaces=0 commit="j"
+12-06 20:05:27.571 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj" sel=28,28 comp=-1,-1]
+12-06 20:05:27.572 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj" -> now="máy chủ tcuar r  của tooicoj "
+12-06 20:05:27.572 28294 28294 W SDLInputConn: diff: keep=28 backspaces=0 commit=" "
+12-06 20:05:28.956 28294 28294 W SDLInputConn: commitText("m", 1) [text="máy chủ tcuar r  của tooicoj " sel=29,29 comp=-1,-1]
+12-06 20:05:28.957 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj " -> now="máy chủ tcuar r  của tooicoj m"
+12-06 20:05:28.957 28294 28294 W SDLInputConn: diff: keep=29 backspaces=0 commit="m"
+12-06 20:05:29.025 28294 28294 W SDLInputConn: commitText("e", 1) [text="máy chủ tcuar r  của tooicoj m" sel=30,30 comp=-1,-1]
+12-06 20:05:29.026 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj m" -> now="máy chủ tcuar r  của tooicoj me"
+12-06 20:05:29.026 28294 28294 W SDLInputConn: diff: keep=30 backspaces=0 commit="e"
+12-06 20:05:29.162 28294 28294 W SDLInputConn: commitText("o", 1) [text="máy chủ tcuar r  của tooicoj me" sel=31,31 comp=-1,-1]
+12-06 20:05:29.164 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj me" -> now="máy chủ tcuar r  của tooicoj meo"
+12-06 20:05:29.164 28294 28294 W SDLInputConn: diff: keep=31 backspaces=0 commit="o"
+12-06 20:05:29.223 28294 28294 W SDLInputConn: replaceText(30, 32, "èo", 1) [text="máy chủ tcuar r  của tooicoj meo" sel=32,32 comp=-1,-1]
+12-06 20:05:29.225 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj meo" -> now="máy chủ tcuar r  của tooicoj mèo"
+12-06 20:05:29.225 28294 28294 W SDLInputConn: diff: keep=30 backspaces=2 commit="èo"
+12-06 20:05:29.607 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj mèo" sel=32,32 comp=-1,-1]
+12-06 20:05:29.608 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo" -> now="máy chủ tcuar r  của tooicoj mèo "
+12-06 20:05:29.608 28294 28294 W SDLInputConn: diff: keep=32 backspaces=0 commit=" "
+12-06 20:05:30.026 28294 28294 W SDLInputConn: commitText("b", 1) [text="máy chủ tcuar r  của tooicoj mèo " sel=33,33 comp=-1,-1]
+12-06 20:05:30.027 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo " -> now="máy chủ tcuar r  của tooicoj mèo b"
+12-06 20:05:30.027 28294 28294 W SDLInputConn: diff: keep=33 backspaces=0 commit="b"
+12-06 20:05:30.212 28294 28294 W SDLInputConn: commitText("i", 1) [text="máy chủ tcuar r  của tooicoj mèo b" sel=34,34 comp=-1,-1]
+12-06 20:05:30.213 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo b" -> now="máy chủ tcuar r  của tooicoj mèo bi"
+12-06 20:05:30.213 28294 28294 W SDLInputConn: diff: keep=34 backspaces=0 commit="i"
+12-06 20:05:30.282 28294 28294 W SDLInputConn: commitText("e", 1) [text="máy chủ tcuar r  của tooicoj mèo bi" sel=35,35 comp=-1,-1]
+12-06 20:05:30.283 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo bi" -> now="máy chủ tcuar r  của tooicoj mèo bie"
+12-06 20:05:30.284 28294 28294 W SDLInputConn: diff: keep=35 backspaces=0 commit="e"
+12-06 20:05:30.438 28294 28294 W SDLInputConn: replaceText(35, 36, "ê", 1) [text="máy chủ tcuar r  của tooicoj mèo bie" sel=36,36 comp=-1,-1]
+12-06 20:05:30.441 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo bie" -> now="máy chủ tcuar r  của tooicoj mèo biê"
+12-06 20:05:30.441 28294 28294 W SDLInputConn: diff: keep=35 backspaces=1 commit="ê"
+12-06 20:05:30.534 28294 28294 W SDLInputConn: commitText("t", 1) [text="máy chủ tcuar r  của tooicoj mèo biê" sel=36,36 comp=-1,-1]
+12-06 20:05:30.535 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biê" -> now="máy chủ tcuar r  của tooicoj mèo biêt"
+12-06 20:05:30.536 28294 28294 W SDLInputConn: diff: keep=36 backspaces=0 commit="t"
+12-06 20:05:30.624 28294 28294 W SDLInputConn: replaceText(35, 37, "ết", 1) [text="máy chủ tcuar r  của tooicoj mèo biêt" sel=37,37 comp=-1,-1]
+12-06 20:05:30.625 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biêt" -> now="máy chủ tcuar r  của tooicoj mèo biết"
+12-06 20:05:30.625 28294 28294 W SDLInputConn: diff: keep=35 backspaces=2 commit="ết"
+12-06 20:05:31.025 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj mèo biết" sel=37,37 comp=-1,-1]
+12-06 20:05:31.026 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết" -> now="máy chủ tcuar r  của tooicoj mèo biết "
+12-06 20:05:31.026 28294 28294 W SDLInputConn: diff: keep=37 backspaces=0 commit=" "
+12-06 20:05:33.375 28294 28294 W SDLInputConn: commitText("h", 1) [text="máy chủ tcuar r  của tooicoj mèo biết " sel=38,38 comp=-1,-1]
+12-06 20:05:33.376 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết " -> now="máy chủ tcuar r  của tooicoj mèo biết h"
+12-06 20:05:33.376 28294 28294 W SDLInputConn: diff: keep=38 backspaces=0 commit="h"
+12-06 20:05:33.515 28294 28294 W SDLInputConn: commitText("e", 1) [text="máy chủ tcuar r  của tooicoj mèo biết h" sel=39,39 comp=-1,-1]
+12-06 20:05:33.516 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết h" -> now="máy chủ tcuar r  của tooicoj mèo biết he"
+12-06 20:05:33.517 28294 28294 W SDLInputConn: diff: keep=39 backspaces=0 commit="e"
+12-06 20:05:33.673 28294 28294 W SDLInputConn: commitText("t", 1) [text="máy chủ tcuar r  của tooicoj mèo biết he" sel=40,40 comp=-1,-1]
+12-06 20:05:33.674 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết he" -> now="máy chủ tcuar r  của tooicoj mèo biết het"
+12-06 20:05:33.674 28294 28294 W SDLInputConn: diff: keep=40 backspaces=0 commit="t"
+12-06 20:05:33.728 28294 28294 W SDLInputConn: replaceText(39, 41, "ét", 1) [text="máy chủ tcuar r  của tooicoj mèo biết het" sel=41,41 comp=-1,-1]
+12-06 20:05:33.731 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết het" -> now="máy chủ tcuar r  của tooicoj mèo biết hét"
+12-06 20:05:33.732 28294 28294 W SDLInputConn: diff: keep=39 backspaces=2 commit="ét"
+12-06 20:05:39.686 28294 28294 W SDLInputConn: commitText("c", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hét" sel=41,41 comp=-1,-1]
+12-06 20:05:39.687 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hét" -> now="máy chủ tcuar r  của tooicoj mèo biết hétc"
+12-06 20:05:39.687 28294 28294 W SDLInputConn: diff: keep=41 backspaces=0 commit="c"
+12-06 20:05:39.875 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tcuar r  của tooicoj mèo biết hétc" sel=42,42 comp=-1,-1]
+12-06 20:05:39.877 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétc" -> now="máy chủ tcuar r  của tooicoj mèo biết hétc"
+12-06 20:05:39.877 28294 28294 W SDLInputConn: diff: keep=42 backspaces=0 commit=""
+12-06 20:05:39.878 28294 28294 W SDLInputConn: commitText("o", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétc" sel=42,42 comp=-1,-1]
+12-06 20:05:39.880 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétc" -> now="máy chủ tcuar r  của tooicoj mèo biết hétco"
+12-06 20:05:39.880 28294 28294 W SDLInputConn: diff: keep=42 backspaces=0 commit="o"
+12-06 20:05:40.079 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétco" sel=43,43 comp=-1,-1]
+12-06 20:05:40.081 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétco" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon"
+12-06 20:05:40.081 28294 28294 W SDLInputConn: diff: keep=43 backspaces=0 commit="n"
+12-06 20:05:40.669 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon" sel=44,44 comp=-1,-1]
+12-06 20:05:40.670 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon "
+12-06 20:05:40.670 28294 28294 W SDLInputConn: diff: keep=44 backspaces=0 commit=" "
+12-06 20:05:40.834 28294 28294 W SDLInputConn: commitText("c", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon " sel=45,45 comp=-1,-1]
+12-06 20:05:40.836 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon " -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon c"
+12-06 20:05:40.836 28294 28294 W SDLInputConn: diff: keep=45 backspaces=0 commit="c"
+12-06 20:05:40.956 28294 28294 W SDLInputConn: commitText("h", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon c" sel=46,46 comp=-1,-1]
+12-06 20:05:40.957 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon c" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon ch"
+12-06 20:05:40.957 28294 28294 W SDLInputConn: diff: keep=46 backspaces=0 commit="h"
+12-06 20:05:41.297 28294 28294 W SDLInputConn: commitText("o", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon ch" sel=47,47 comp=-1,-1]
+12-06 20:05:41.302 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon ch" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon cho"
+12-06 20:05:41.302 28294 28294 W SDLInputConn: diff: keep=47 backspaces=0 commit="o"
+12-06 20:05:41.435 28294 28294 W SDLInputConn: replaceText(47, 48, "ó", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon cho" sel=48,48 comp=-1,-1]
+12-06 20:05:41.437 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon cho" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó"
+12-06 20:05:41.437 28294 28294 W SDLInputConn: diff: keep=47 backspaces=1 commit="ó"
+12-06 20:05:41.703 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó" sel=48,48 comp=-1,-1]
+12-06 20:05:41.704 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó "
+12-06 20:05:41.704 28294 28294 W SDLInputConn: diff: keep=48 backspaces=0 commit=" "
+12-06 20:05:42.007 28294 28294 W SDLInputConn: commitText("b", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó " sel=49,49 comp=-1,-1]
+12-06 20:05:42.008 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó " -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó b"
+12-06 20:05:42.008 28294 28294 W SDLInputConn: diff: keep=49 backspaces=0 commit="b"
+12-06 20:05:42.172 28294 28294 W SDLInputConn: commitText("i", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó b" sel=50,50 comp=-1,-1]
+12-06 20:05:42.174 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó b" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó bi"
+12-06 20:05:42.174 28294 28294 W SDLInputConn: diff: keep=50 backspaces=0 commit="i"
+12-06 20:05:42.241 28294 28294 W SDLInputConn: commitText("e", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó bi" sel=51,51 comp=-1,-1]
+12-06 20:05:42.242 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó bi" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó bie"
+12-06 20:05:42.242 28294 28294 W SDLInputConn: diff: keep=51 backspaces=0 commit="e"
+12-06 20:05:42.389 28294 28294 W SDLInputConn: replaceText(51, 52, "ê", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó bie" sel=52,52 comp=-1,-1]
+12-06 20:05:42.390 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó bie" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biê"
+12-06 20:05:42.390 28294 28294 W SDLInputConn: diff: keep=51 backspaces=1 commit="ê"
+12-06 20:05:42.493 28294 28294 W SDLInputConn: commitText("t", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biê" sel=52,52 comp=-1,-1]
+12-06 20:05:42.495 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biê" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biêt"
+12-06 20:05:42.495 28294 28294 W SDLInputConn: diff: keep=52 backspaces=0 commit="t"
+12-06 20:05:42.589 28294 28294 W SDLInputConn: replaceText(51, 53, "ết", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biêt" sel=53,53 comp=-1,-1]
+12-06 20:05:42.590 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biêt" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết"
+12-06 20:05:42.590 28294 28294 W SDLInputConn: diff: keep=51 backspaces=2 commit="ết"
+12-06 20:05:42.791 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết" sel=53,53 comp=-1,-1]
+12-06 20:05:42.792 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết "
+12-06 20:05:42.792 28294 28294 W SDLInputConn: diff: keep=53 backspaces=0 commit=" "
+12-06 20:05:43.231 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết " sel=54,54 comp=-1,-1]
+12-06 20:05:43.234 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết " -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết n"
+12-06 20:05:43.234 28294 28294 W SDLInputConn: diff: keep=54 backspaces=0 commit="n"
+12-06 20:05:43.303 28294 28294 W SDLInputConn: commitText("a", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết n" sel=55,55 comp=-1,-1]
+12-06 20:05:43.305 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết n" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết na"
+12-06 20:05:43.305 28294 28294 W SDLInputConn: diff: keep=55 backspaces=0 commit="a"
+12-06 20:05:43.473 28294 28294 W SDLInputConn: replaceText(55, 56, "ă", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết na" sel=56,56 comp=-1,-1]
+12-06 20:05:43.475 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết na" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nă"
+12-06 20:05:43.475 28294 28294 W SDLInputConn: diff: keep=55 backspaces=1 commit="ă"
+12-06 20:05:43.581 28294 28294 W SDLInputConn: commitText("m", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nă" sel=56,56 comp=-1,-1]
+12-06 20:05:43.583 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nă" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết năm"
+12-06 20:05:43.583 28294 28294 W SDLInputConn: diff: keep=56 backspaces=0 commit="m"
+12-06 20:05:43.706 28294 28294 W SDLInputConn: replaceText(55, 57, "ằm", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết năm" sel=57,57 comp=-1,-1]
+12-06 20:05:43.707 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết năm" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nằm"
+12-06 20:05:43.707 28294 28294 W SDLInputConn: diff: keep=55 backspaces=2 commit="ằm"
+12-06 20:05:44.512 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nằm" sel=57,57 comp=-1,-1]
+12-06 20:05:44.513 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nằm" -> now="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nằmn"
+12-06 20:05:44.514 28294 28294 W SDLInputConn: diff: keep=57 backspaces=0 commit="n"
+12-06 20:05:51.200 28294 28294 W SDLInputConn: replaceText(30, 32, "éo", 1) [text="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nằmn" sel=58,58 comp=-1,-1]
+12-06 20:05:51.202 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj mèo biết hétcon chó biết nằmn" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmn"
+12-06 20:05:51.202 28294 28294 W SDLInputConn: diff: keep=30 backspaces=28 commit="éo biết hétcon chó biết nằmn"
+12-06 20:05:51.331 28294 28294 W SDLInputConn: commitText("o", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmn" sel=58,58 comp=-1,-1]
+12-06 20:05:51.332 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmn" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmno"
+12-06 20:05:51.332 28294 28294 W SDLInputConn: diff: keep=58 backspaces=0 commit="o"
+12-06 20:05:51.522 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmno" sel=59,59 comp=-1,-1]
+12-06 20:05:51.523 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmno" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmno"
+12-06 20:05:51.523 28294 28294 W SDLInputConn: diff: keep=59 backspaces=0 commit=""
+12-06 20:05:51.523 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmno" sel=59,59 comp=-1,-1]
+12-06 20:05:51.524 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmno" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnon"
+12-06 20:05:51.524 28294 28294 W SDLInputConn: diff: keep=59 backspaces=0 commit="n"
+12-06 20:05:51.968 28294 28294 W SDLInputConn: commitText("g", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnon" sel=60,60 comp=-1,-1]
+12-06 20:05:51.969 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnon" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnong"
+12-06 20:05:51.969 28294 28294 W SDLInputConn: diff: keep=60 backspaces=0 commit="g"
+12-06 20:05:52.150 28294 28294 W SDLInputConn: commitText("s", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnong" sel=61,61 comp=-1,-1]
+12-06 20:05:52.152 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnong" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs"
+12-06 20:05:52.152 28294 28294 W SDLInputConn: diff: keep=61 backspaces=0 commit="s"
+12-06 20:05:52.621 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs" sel=62,62 comp=-1,-1]
+12-06 20:05:52.622 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs "
+12-06 20:05:52.623 28294 28294 W SDLInputConn: diff: keep=62 backspaces=0 commit=" "
+12-06 20:05:57.389 28294 28294 W SDLInputConn: commitText("m", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs " sel=63,63 comp=-1,-1]
+12-06 20:05:57.390 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs " -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m"
+12-06 20:05:57.391 28294 28294 W SDLInputConn: diff: keep=63 backspaces=0 commit="m"
+12-06 20:05:57.593 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m" sel=64,64 comp=-1,-1]
+12-06 20:05:57.595 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m"
+12-06 20:05:57.595 28294 28294 W SDLInputConn: diff: keep=64 backspaces=0 commit=""
+12-06 20:05:58.343 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m" sel=64,64 comp=-1,-1]
+12-06 20:05:58.344 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m "
+12-06 20:05:58.344 28294 28294 W SDLInputConn: diff: keep=64 backspaces=0 commit=" "
+12-06 20:05:58.977 28294 28294 W SDLInputConn: commitText("s", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m " sel=65,65 comp=-1,-1]
+12-06 20:05:58.979 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m " -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m s"
+12-06 20:05:58.979 28294 28294 W SDLInputConn: diff: keep=65 backspaces=0 commit="s"
+12-06 20:05:59.261 28294 28294 W SDLInputConn: commitText("o", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m s" sel=66,66 comp=-1,-1]
+12-06 20:05:59.262 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m s" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m so"
+12-06 20:05:59.262 28294 28294 W SDLInputConn: diff: keep=66 backspaces=0 commit="o"
+12-06 20:05:59.481 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m so" sel=67,67 comp=-1,-1]
+12-06 20:05:59.482 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m so" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m son"
+12-06 20:05:59.482 28294 28294 W SDLInputConn: diff: keep=67 backspaces=0 commit="n"
+12-06 20:05:59.729 28294 28294 W SDLInputConn: commitText("a", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m son" sel=68,68 comp=-1,-1]
+12-06 20:05:59.730 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m son" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sona"
+12-06 20:05:59.730 28294 28294 W SDLInputConn: diff: keep=68 backspaces=0 commit="a"
+12-06 20:05:59.779 28294 28294 W SDLInputConn: commitText("t", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sona" sel=69,69 comp=-1,-1]
+12-06 20:05:59.780 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sona" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonat"
+12-06 20:05:59.780 28294 28294 W SDLInputConn: diff: keep=69 backspaces=0 commit="t"
+12-06 20:05:59.937 28294 28294 W SDLInputConn: commitText("s", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonat" sel=70,70 comp=-1,-1]
+12-06 20:05:59.940 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonat" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonats"
+12-06 20:05:59.940 28294 28294 W SDLInputConn: diff: keep=70 backspaces=0 commit="s"
+12-06 20:06:00.631 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonats" sel=71,71 comp=-1,-1]
+12-06 20:06:00.631 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonats" -> now="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonats "
+12-06 20:06:00.632 28294 28294 W SDLInputConn: diff: keep=71 backspaces=0 commit=" "
+12-06 20:06:03.815 28294 28294 W SDLInputConn: replaceText(35, 36, "ês", 1) [text="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonats " sel=72,72 comp=-1,-1]
+12-06 20:06:03.816 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biết hétcon chó biết nằmnongs m sonats " -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats "
+12-06 20:06:03.816 28294 28294 W SDLInputConn: diff: keep=35 backspaces=37 commit="êst hétcon chó biết nằmnongs m sonats "
+12-06 20:06:03.889 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats " sel=73,73 comp=-1,-1]
+12-06 20:06:03.890 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats " -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats "
+12-06 20:06:03.890 28294 28294 W SDLInputConn: diff: keep=73 backspaces=0 commit=""
+12-06 20:06:03.891 28294 28294 W SDLInputConn: commitText("o", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats " sel=73,73 comp=-1,-1]
+12-06 20:06:03.892 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats " -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats o"
+12-06 20:06:03.892 28294 28294 W SDLInputConn: diff: keep=73 backspaces=0 commit="o"
+12-06 20:06:04.078 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats o" sel=74,74 comp=-1,-1]
+12-06 20:06:04.079 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats o" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats on"
+12-06 20:06:04.080 28294 28294 W SDLInputConn: diff: keep=74 backspaces=0 commit="n"
+12-06 20:06:04.327 28294 28294 W SDLInputConn: commitText("g", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats on" sel=75,75 comp=-1,-1]
+12-06 20:06:04.329 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats on" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats ong"
+12-06 20:06:04.329 28294 28294 W SDLInputConn: diff: keep=75 backspaces=0 commit="g"
+12-06 20:06:04.447 28294 28294 W SDLInputConn: replaceText(73, 76, "óng", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats ong" sel=76,76 comp=-1,-1]
+12-06 20:06:04.452 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats ong" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng"
+12-06 20:06:04.452 28294 28294 W SDLInputConn: diff: keep=73 backspaces=3 commit="óng"
+12-06 20:06:05.141 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng" sel=76,76 comp=-1,-1]
+12-06 20:06:05.144 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng "
+12-06 20:06:05.145 28294 28294 W SDLInputConn: diff: keep=76 backspaces=0 commit=" "
+12-06 20:06:05.387 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng " sel=77,77 comp=-1,-1]
+12-06 20:06:05.389 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng " -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng n"
+12-06 20:06:05.389 28294 28294 W SDLInputConn: diff: keep=77 backspaces=0 commit="n"
+12-06 20:06:05.627 28294 28294 W SDLInputConn: commitText("g", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng n" sel=78,78 comp=-1,-1]
+12-06 20:06:05.629 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng n" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ng"
+12-06 20:06:05.629 28294 28294 W SDLInputConn: diff: keep=78 backspaces=0 commit="g"
+12-06 20:06:05.781 28294 28294 W SDLInputConn: commitText("a", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ng" sel=79,79 comp=-1,-1]
+12-06 20:06:05.782 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ng" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng nga"
+12-06 20:06:05.782 28294 28294 W SDLInputConn: diff: keep=79 backspaces=0 commit="a"
+12-06 20:06:05.876 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng nga" sel=80,80 comp=-1,-1]
+12-06 20:06:05.878 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng nga" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngan"
+12-06 20:06:05.878 28294 28294 W SDLInputConn: diff: keep=80 backspaces=0 commit="n"
+12-06 20:06:06.082 28294 28294 W SDLInputConn: commitText("g", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngan" sel=81,81 comp=-1,-1]
+12-06 20:06:06.083 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngan" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang"
+12-06 20:06:06.083 28294 28294 W SDLInputConn: diff: keep=81 backspaces=0 commit="g"
+12-06 20:06:06.754 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang" sel=82,82 comp=-1,-1]
+12-06 20:06:06.755 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang "
+12-06 20:06:06.755 28294 28294 W SDLInputConn: diff: keep=82 backspaces=0 commit=" "
+12-06 20:06:07.716 28294 28294 W SDLInputConn: commitText("l", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang " sel=83,83 comp=-1,-1]
+12-06 20:06:07.717 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang " -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang l"
+12-06 20:06:07.717 28294 28294 W SDLInputConn: diff: keep=83 backspaces=0 commit="l"
+12-06 20:06:07.835 28294 28294 W SDLInputConn: commitText("a", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang l" sel=84,84 comp=-1,-1]
+12-06 20:06:07.837 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang l" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang la"
+12-06 20:06:07.837 28294 28294 W SDLInputConn: diff: keep=84 backspaces=0 commit="a"
+12-06 20:06:08.201 28294 28294 W SDLInputConn: replaceText(84, 85, "à", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang la" sel=85,85 comp=-1,-1]
+12-06 20:06:08.203 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang la" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là"
+12-06 20:06:08.203 28294 28294 W SDLInputConn: diff: keep=84 backspaces=1 commit="à"
+12-06 20:06:08.424 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là" sel=85,85 comp=-1,-1]
+12-06 20:06:08.426 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là "
+12-06 20:06:08.426 28294 28294 W SDLInputConn: diff: keep=85 backspaces=0 commit=" "
+12-06 20:06:08.716 28294 28294 W SDLInputConn: commitText("s", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là " sel=86,86 comp=-1,-1]
+12-06 20:06:08.718 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là " -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là s"
+12-06 20:06:08.718 28294 28294 W SDLInputConn: diff: keep=86 backspaces=0 commit="s"
+12-06 20:06:08.811 28294 28294 W SDLInputConn: commitText("o", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là s" sel=87,87 comp=-1,-1]
+12-06 20:06:08.813 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là s" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là so"
+12-06 20:06:08.813 28294 28294 W SDLInputConn: diff: keep=87 backspaces=0 commit="o"
+12-06 20:06:09.032 28294 28294 W SDLInputConn: commitText("n", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là so" sel=88,88 comp=-1,-1]
+12-06 20:06:09.033 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là so" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là son"
+12-06 20:06:09.033 28294 28294 W SDLInputConn: diff: keep=88 backspaces=0 commit="n"
+12-06 20:06:09.316 28294 28294 W SDLInputConn: commitText("g", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là son" sel=89,89 comp=-1,-1]
+12-06 20:06:09.318 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là son" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là song"
+12-06 20:06:09.318 28294 28294 W SDLInputConn: diff: keep=89 backspaces=0 commit="g"
+12-06 20:06:09.411 28294 28294 W SDLInputConn: replaceText(87, 90, "óng", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là song" sel=90,90 comp=-1,-1]
+12-06 20:06:09.412 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là song" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là sóng"
+12-06 20:06:09.412 28294 28294 W SDLInputConn: diff: keep=87 backspaces=3 commit="óng"
+12-06 20:06:09.687 28294 28294 W SDLInputConn: commitText(" ", 1) [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là sóng" sel=90,90 comp=-1,-1]
+12-06 20:06:09.692 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là sóng" -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là sóng "
+12-06 20:06:09.692 28294 28294 W SDLInputConn: diff: keep=90 backspaces=0 commit=" "
+12-06 20:06:15.453 28294 28294 W SDLInputConn: finishComposingText() [text="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là sóng " sel=91,91 comp=-1,-1]
+12-06 20:06:15.461 28294 28294 W SDLInputConn: updateText sent="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là sóng " -> now="máy chủ tcuar r  của tooicoj méo biêst hétcon chó biết nằmnongs m sonats óng ngang là sóng "
+12-06 20:06:15.462 28294 28294 W SDLInputConn: diff: keep=91 backspaces=0 commit=""
+12-06 20:06:15.735 28294 28294 I SDLImeController: IME: visibility changed to hidden

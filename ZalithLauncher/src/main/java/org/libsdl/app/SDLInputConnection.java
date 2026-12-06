@@ -26,6 +26,8 @@ class SDLInputConnection extends BaseInputConnection
     private final View mView;
     protected String mCommittedText = "";
     private static final String TAG = "SDLInputConn";
+    /** 调试日志开关：true 时在 logcat（W 级别）逐条输出输入法调用与差量同步过程 */
+    private static final boolean DEBUG = false;
 
     /** true：只在文本确认后才发给游戏（输入时看不到未确认的字，但最稳）；false：实时显示 */
     private static final boolean BUFFER_COMPOSING = false;
@@ -74,7 +76,7 @@ class SDLInputConnection extends BaseInputConnection
 
     @Override
     public boolean commitText(CharSequence text, int newCursorPosition) {
-        Log.w(TAG, "commitText(\"" + text + "\", " + newCursorPosition + ")" + dumpState());
+        if (DEBUG) Log.w(TAG, "commitText(\"" + text + "\", " + newCursorPosition + ")" + dumpState());
         if (!super.commitText(text, newCursorPosition)) {
             return false;
         }
@@ -85,7 +87,7 @@ class SDLInputConnection extends BaseInputConnection
 
     @Override
     public boolean setComposingText(CharSequence text, int newCursorPosition) {
-        Log.w(TAG, "setComposingText(\"" + text + "\", " + newCursorPosition + ")" + dumpState());
+        if (DEBUG) Log.w(TAG, "setComposingText(\"" + text + "\", " + newCursorPosition + ")" + dumpState());
         if (!super.setComposingText(text, newCursorPosition)) {
             return false;
         }
@@ -124,7 +126,7 @@ class SDLInputConnection extends BaseInputConnection
     public boolean deleteSurroundingText(int beforeLength, int afterLength) {
         // Workaround to capture backspace key. Ref: http://stackoverflow.com/questions>/14560344/android-backspace-in-webview-baseinputconnection
         // and https://bugzilla.libsdl.org/show_bug.cgi?id=2265
-        Log.w(TAG, "deleteSurroundingText(" + beforeLength + ", " + afterLength + ")" + dumpState());
+        if (DEBUG) Log.w(TAG, "deleteSurroundingText(" + beforeLength + ", " + afterLength + ")" + dumpState());
         final Editable content = getEditable();
         final int lengthBefore = content == null ? 0 : content.length();
 
@@ -178,7 +180,7 @@ class SDLInputConnection extends BaseInputConnection
 
     @Override
     public boolean deleteSurroundingTextInCodePoints(int beforeLength, int afterLength) {
-        Log.w(TAG, "deleteSurroundingTextInCodePoints(" + beforeLength + ", " + afterLength + ")" + dumpState());
+        if (DEBUG) Log.w(TAG, "deleteSurroundingTextInCodePoints(" + beforeLength + ", " + afterLength + ")" + dumpState());
         boolean r = super.deleteSurroundingTextInCodePoints(beforeLength, afterLength);
         updateText();
         notifyImeSelection();
@@ -188,7 +190,7 @@ class SDLInputConnection extends BaseInputConnection
     // API 34 的 InputConnection.replaceText；不加 @Override，低版本/签名不符时静默不生效而不是编译失败
     public boolean replaceText(int start, int end, CharSequence text, int newCursorPosition,
                                android.view.inputmethod.TextAttribute textAttribute) {
-        Log.w(TAG, "replaceText(" + start + ", " + end + ", \"" + text + "\", " + newCursorPosition + ")" + dumpState());
+        if (DEBUG) Log.w(TAG, "replaceText(" + start + ", " + end + ", \"" + text + "\", " + newCursorPosition + ")" + dumpState());
         boolean r = super.replaceText(start, end, text, newCursorPosition, textAttribute);
         updateText();
         notifyImeSelection();
@@ -197,7 +199,7 @@ class SDLInputConnection extends BaseInputConnection
 
     @Override
     public boolean setComposingRegion(int start, int end) {
-        Log.w(TAG, "setComposingRegion(" + start + ", " + end + ")" + dumpState());
+        if (DEBUG) Log.w(TAG, "setComposingRegion(" + start + ", " + end + ")" + dumpState());
         boolean r = super.setComposingRegion(start, end);
         updateText();
         notifyImeSelection();
@@ -206,7 +208,7 @@ class SDLInputConnection extends BaseInputConnection
 
     @Override
     public boolean setSelection(int start, int end) {
-        Log.w(TAG, "setSelection(" + start + ", " + end + ")" + dumpState());
+        if (DEBUG) Log.w(TAG, "setSelection(" + start + ", " + end + ")" + dumpState());
         boolean r = super.setSelection(start, end);
         notifyImeSelection();
         return r;
@@ -214,7 +216,7 @@ class SDLInputConnection extends BaseInputConnection
 
     @Override
     public boolean finishComposingText() {
-        Log.w(TAG, "finishComposingText()" + dumpState());
+        if (DEBUG) Log.w(TAG, "finishComposingText()" + dumpState());
         boolean r = super.finishComposingText();
         updateText();
         notifyImeSelection();
@@ -223,7 +225,7 @@ class SDLInputConnection extends BaseInputConnection
 
     @Override
     public boolean commitCorrection(android.view.inputmethod.CorrectionInfo correctionInfo) {
-        Log.w(TAG, "commitCorrection()");
+        if (DEBUG) Log.w(TAG, "commitCorrection()");
         return super.commitCorrection(correctionInfo);
     }
 
@@ -250,7 +252,7 @@ class SDLInputConnection extends BaseInputConnection
                         getComposingSpanStart(c), getComposingSpanEnd(c));
             }
         } catch (Throwable t) {
-            Log.w(TAG, "updateSelection failed: " + t);
+            if (DEBUG) Log.w(TAG, "updateSelection failed: " + t);
         }
     }
 
@@ -279,12 +281,12 @@ class SDLInputConnection extends BaseInputConnection
         // 而退格键事件照常送达：若此时仍推进 mCommittedText，就会"只删不补"，
         // 本地记录与游戏输入框永久失配。通道关闭时不发送也不推进，待通道恢复后按差量补发。
         if (!isNativeChannelOpen()) {
-            Log.w(TAG, "text input channel inactive, update deferred");
+            if (DEBUG) Log.w(TAG, "text input channel inactive, update deferred");
             return;
         }
 
         String text = getSettledText();
-        Log.w(TAG, "updateText sent=\"" + mCommittedText + "\" -> now=\"" + text + "\"");
+        if (DEBUG) Log.w(TAG, "updateText sent=\"" + mCommittedText + "\" -> now=\"" + text + "\"");
         int compareLength = Math.min(text.length(), mCommittedText.length());
         int matchLength, offset;
 
@@ -303,7 +305,7 @@ class SDLInputConnection extends BaseInputConnection
             offset += Character.charCount(codePoint);
         }
 
-        Log.w(TAG, "diff: keep=" + matchLength + " backspaces=" + (mCommittedText.codePointCount(matchLength, mCommittedText.length()))
+        if (DEBUG) Log.w(TAG, "diff: keep=" + matchLength + " backspaces=" + (mCommittedText.codePointCount(matchLength, mCommittedText.length()))
                 + " commit=\"" + (matchLength < text.length() ? text.substring(matchLength) : "") + "\"");
         if (matchLength < text.length()) {
             String pendingText = text.subSequence(matchLength, text.length()).toString();
