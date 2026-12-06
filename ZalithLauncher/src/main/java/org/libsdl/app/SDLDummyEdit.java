@@ -6,6 +6,8 @@
 package org.libsdl.app;
 
 import android.content.Context;
+import android.text.InputType;
+import android.util.Log;
 import android.view.KeyEvent;
 import android.view.View;
 import android.view.inputmethod.EditorInfo;
@@ -16,6 +18,9 @@ import android.view.inputmethod.InputConnection;
  */
 public class SDLDummyEdit extends View implements View.OnKeyListener
 {
+    /** true：去掉 NO_SUGGESTIONS 等标志，让输入法使用标准的合成文本模式 */
+    private static final boolean FORCE_STANDARD_TEXT_MODE = true;
+
     InputConnection ic;
     int input_type;
 
@@ -72,7 +77,21 @@ public class SDLDummyEdit extends View implements View.OnKeyListener
     public InputConnection onCreateInputConnection(EditorInfo outAttrs) {
         ic = new SDLInputConnection(this, true);
 
-        outAttrs.inputType = input_type;
+        // Minecraft 经 SDL 传来的 inputType 带有"不要建议"之类的标志时，Gboard 会退化成"逐字 commitText +
+        // 事后 replaceText 改写"的模式：它不再把正在输入的词作为合成文本交给编辑器，既丢失词边界
+        // （越南语 Telex 的声调要回头改前面的字），候选栏也乱。这里去掉这些标志，让输入法走标准的合成路径。
+        int type = input_type;
+        Log.w("SDLDummyEdit", "onCreateInputConnection inputType=0x" + Integer.toHexString(type));
+        if (FORCE_STANDARD_TEXT_MODE && (type & InputType.TYPE_MASK_CLASS) == InputType.TYPE_CLASS_TEXT) {
+            int variation = type & InputType.TYPE_MASK_VARIATION;
+            type &= ~(InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS | InputType.TYPE_MASK_VARIATION);
+            // 密码类保持原样，其余统一按普通文本
+            type |= (variation == InputType.TYPE_TEXT_VARIATION_PASSWORD
+                    || variation == InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD)
+                    ? variation : InputType.TYPE_TEXT_VARIATION_NORMAL;
+            Log.w("SDLDummyEdit", "forced inputType=0x" + Integer.toHexString(type));
+        }
+        outAttrs.inputType = type;
         outAttrs.imeOptions = EditorInfo.IME_FLAG_NO_EXTRACT_UI |
                               EditorInfo.IME_FLAG_NO_FULLSCREEN /* API 11 */;
 
