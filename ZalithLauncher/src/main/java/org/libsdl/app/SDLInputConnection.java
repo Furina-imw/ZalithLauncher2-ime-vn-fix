@@ -268,6 +268,13 @@ class SDLInputConnection extends BaseInputConnection
         if (content == null) {
             return;
         }
+        // 游戏输入框只能在末尾追加/退格，所以本地光标必须始终停在末尾。
+        // Gboard 用 replaceText(start, end, text, 1) 给前面的字加声调后，光标会被放到被替换字符之后
+        // （中间位置），之后输入的字就插进了词的中间，游戏端为了对齐又会反复退格重打，越错越乱。
+        final int len = content.length();
+        if (Selection.getSelectionStart(content) != len || Selection.getSelectionEnd(content) != len) {
+            Selection.setSelection(content, len);
+        }
         // SDL 的 nativeCommitText 在文本输入通道关闭时会静默丢弃文本，
         // 而退格键事件照常送达：若此时仍推进 mCommittedText，就会"只删不补"，
         // 本地记录与游戏输入框永久失配。通道关闭时不发送也不推进，待通道恢复后按差量补发。
