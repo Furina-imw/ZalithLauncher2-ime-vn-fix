@@ -10,6 +10,7 @@ import androidx.annotation.Keep;
 import android.content.Context;
 import android.text.Editable;
 import android.text.Selection;
+import android.text.TextWatcher;
 import android.util.Log;
 import android.view.KeyEvent;
 import android.view.View;
@@ -36,6 +37,13 @@ class SDLInputConnection extends BaseInputConnection
         super(targetView, fullEditor);
         mView = targetView;
         mEditText = new EditText(SDL.getContext());
+        // 统一入口：Editable 是唯一的事实来源。无论输入法通过哪条路径（含未被 override 的）改动文本，
+        // 都在这里触发与游戏的差量同步；批处理期间 updateText 会自行延后。
+        mEditText.getEditableText().addTextChangedListener(new TextWatcher() {
+            @Override public void beforeTextChanged(CharSequence s, int st, int c, int a) {}
+            @Override public void onTextChanged(CharSequence s, int st, int b, int c) {}
+            @Override public void afterTextChanged(Editable e) { updateText(); }
+        });
     }
 
     @Override
@@ -64,6 +72,19 @@ class SDLInputConnection extends BaseInputConnection
 //        }
 //
 //        return super.sendKeyEvent(event);
+        if (DEBUG) Log.w(TAG, "sendKeyEvent(" + event + ")" + dumpState());
+        // Gboard 有时用按键事件发送空格，被忽略会导致空格丢失、Gboard 状态错乱：改走 commitText。
+        if ((event.getFlags() & KeyEvent.FLAG_SOFT_KEYBOARD) != 0
+                && event.getKeyCode() == KeyEvent.KEYCODE_SPACE) {
+            if (event.getAction() == KeyEvent.ACTION_DOWN) return commitText(" ", 1);
+            return true;
+        }
+        // 软键盘的退格同样走本地 Editable，保持与输入法一致
+        if ((event.getFlags() & KeyEvent.FLAG_SOFT_KEYBOARD) != 0
+                && event.getKeyCode() == KeyEvent.KEYCODE_DEL) {
+            if (event.getAction() == KeyEvent.ACTION_DOWN) return deleteSurroundingText(1, 0);
+            return true;
+        }
         //输入法合成的文本事件不代表游戏按键，Ctrl 组合键仍需保留按键转发
         if ((event.getFlags() & KeyEvent.FLAG_SOFT_KEYBOARD) != 0 && SDLActivity.isTextInputEvent(event)) {
             return true;
