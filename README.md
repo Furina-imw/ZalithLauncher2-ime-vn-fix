@@ -1,3 +1,6 @@
+NOTE: This is a small patch for the input function that was corrupted when typing with punctuated languages in the original repo, but it wasn't fixed, so I did it with the help of claude. 
+
+
 # Zalith Launcher 2
 ![Downloads](https://img.shields.io/github/downloads/ZalithLauncher/ZalithLauncher2/total)
 [![Sponsor](https://img.shields.io/badge/sponsor-30363D?logo=GitHub-Sponsors)](https://afdian.com/a/MovTery)
