@@ -1,5 +1,8 @@
-NOTE: This is a small patch for the input function that was corrupted when typing with punctuated languages in the original repo, but it wasn't fixed, so I did it with the help of claude. 
+NOTE: 
 
+-This is a small patch for the input function that was corrupted when typing with punctuated languages in the original repo, but it wasn't fixed, so I did it with the help of claude. 
+
+-Of course, I already reported this issue, and it was fixed in a CI build, but strangely, it wasn't integrated into the latest release even though more than a month has passed. I raised another issue but received no response.
 
 # Zalith Launcher 2
 ![Downloads](https://img.shields.io/github/downloads/ZalithLauncher/ZalithLauncher2/total)
